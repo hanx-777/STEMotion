@@ -1,3 +1,18 @@
+<div align="center">
+  <img src="./docs/assets/readme/stemotion-hero.svg" alt="STEMotion — Subject-Guided RAG & Multi-Agent Tutoring Platform" width="100%" />
+  <br />
+  <br />
+  <img src="https://img.shields.io/badge/Next.js-16-18181B?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
+  <img src="https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Domain-Physics_Mechanics-0969da?style=flat-square" alt="Physics Mechanics" />
+  <img src="https://img.shields.io/badge/License-MIT-238636?style=flat-square" alt="MIT License" />
+</div>
+
+<br />
+
+> **English Overview:** **STEMotion (学科智引)** is a subject-specific RAG and multi-agent AI tutoring & teaching assistant platform built with Next.js 16, React 19, and TypeScript (competition showcase `XH202620`, focused on university *Physics Mechanics*). It pairs isolated `skill.yaml` subject configs and local citation-grounded RAG with multi-agent HTML/SVG/Canvas interactive experiment generation (`/learn`, `/teach`, `/lab`, `/knowledge`, `/assets`, `/settings`).
+
 # 作品名称：学科智引：基于RAG的垂类大模型助学助教平台
 
 本作品面向高校课程教学场景，构建基于学科Skill、课程知识库与RAG检索增强的垂类大模型助学助教平台。系统支持可信问答、引用追溯、分步讲解、错因诊断、教师备课与交互式教学资源生成，形成面向学生学习与教师教学的智能应用闭环。

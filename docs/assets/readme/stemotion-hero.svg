@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" fill="none">
+<defs><linearGradient id="g" x1="0" y1="0" x2="960" y2="230" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F6F2EA"/><stop offset="1" stop-color="#F0D8CB"/></linearGradient>
+<pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#D6CEC0" opacity="0.7"/></pattern></defs>
+<rect x="1" y="1" width="958" height="228" rx="18" fill="url(#g)" stroke="#DDD4C5" stroke-width="1.4"/>
+<rect x="1" y="1" width="958" height="228" rx="18" fill="url(#d)"/>
+<path d="M0 206 C 160 184, 300 226, 460 208 S 760 184, 960 206 L960 230 L0 230 Z" fill="#C96442" fill-opacity="0.18"/>
+<rect x="40" y="34" width="4" height="18" rx="2" fill="#C96442"/>
+<text x="54" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#B85335" letter-spacing="1.4">SUBJECT RAG · MULTI-AGENT LAB</text>
+<text x="40" y="96" font-family="Georgia, 'Times New Roman', 'Songti SC', serif" font-size="38" font-weight="700" fill="#1F1D1A">STEMotion · 学科智引</text>
+<text x="40" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="15" font-weight="500" fill="#575046">基于学科 Skill 与本地 RAG 的垂类大模型助学助教平台（XH202620 大学物理力学版）</text>
+<text x="40" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="13" fill="#786F64">Subject skills · Citation-grounded local RAG · Multi-agent interactive labs</text>
+<rect x="40" y="176" width="100" height="26" rx="13" fill="#FAF7F2" stroke="#DDD4C5"/><text x="90" y="193" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#3B3530">Next.js 16</text><rect x="150.0" y="176" width="100" height="26" rx="13" fill="#FAF7F2" stroke="#DDD4C5"/><text x="200" y="193" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#3B3530">TF-IDF RAG</text><rect x="260.0" y="176" width="152" height="26" rx="13" fill="#FAF7F2" stroke="#DDD4C5"/><text x="336" y="193" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#3B3530">LearningBlueprint</text>
+<rect x="720" y="36" width="200" height="128" rx="14" fill="#FAF7F2" stroke="#DDD4C5"/>
+<text x="738" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#B85335" letter-spacing="1.2">/learn · /teach · /lab</text>
+<path d="M742 140 Q 820 52 898 140" stroke="#C96442" stroke-width="2.5" stroke-dasharray="5 5" fill="none"/>
+<circle cx="820" cy="96" r="6" fill="#211E1B"/><line x1="738" y1="140" x2="902" y2="140" stroke="#DDD4C5" stroke-width="1.5"/>
+</svg>
